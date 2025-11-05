@@ -1,0 +1,14 @@
+C:\Users\carlo\source\repos\polinomios\polinomios\bin\Debug\net8.0\polinomios.exe
+C:\Users\carlo\source\repos\polinomios\polinomios\bin\Debug\net8.0\polinomios.deps.json
+C:\Users\carlo\source\repos\polinomios\polinomios\bin\Debug\net8.0\polinomios.runtimeconfig.json
+C:\Users\carlo\source\repos\polinomios\polinomios\bin\Debug\net8.0\polinomios.dll
+C:\Users\carlo\source\repos\polinomios\polinomios\bin\Debug\net8.0\polinomios.pdb
+C:\Users\carlo\source\repos\polinomios\polinomios\obj\Debug\net8.0\polinomios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\carlo\source\repos\polinomios\polinomios\obj\Debug\net8.0\polinomios.AssemblyInfoInputs.cache
+C:\Users\carlo\source\repos\polinomios\polinomios\obj\Debug\net8.0\polinomios.AssemblyInfo.cs
+C:\Users\carlo\source\repos\polinomios\polinomios\obj\Debug\net8.0\polinomios.csproj.CoreCompileInputs.cache
+C:\Users\carlo\source\repos\polinomios\polinomios\obj\Debug\net8.0\polinomios.dll
+C:\Users\carlo\source\repos\polinomios\polinomios\obj\Debug\net8.0\refint\polinomios.dll
+C:\Users\carlo\source\repos\polinomios\polinomios\obj\Debug\net8.0\polinomios.pdb
+C:\Users\carlo\source\repos\polinomios\polinomios\obj\Debug\net8.0\polinomios.genruntimeconfig.cache
+C:\Users\carlo\source\repos\polinomios\polinomios\obj\Debug\net8.0\ref\polinomios.dll

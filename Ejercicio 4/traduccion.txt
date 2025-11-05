@@ -1,0 +1,1 @@
+entero principal entero x 5 si x 0 retornar x sino retornar 0 ­ºð­ºîþ 
